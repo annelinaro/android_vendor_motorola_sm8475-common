@@ -9,6 +9,7 @@ soong_namespace {
         "hardware/qcom/wlan/qcwcn",
         "vendor/qcom/common/vendor/media/5.10",
         "vendor/qcom/common/vendor/display/5.10",
+        "vendor/qcom/common/system/display",
     ],
 }
 
