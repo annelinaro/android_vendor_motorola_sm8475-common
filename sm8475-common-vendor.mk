@@ -801,6 +801,7 @@ PRODUCT_PACKAGES += \
     CneApp \
     IWlanService \
     TimeService \
+    com.qualcomm.qti.gpudrivers.taro.api31 \
     uimgbaservice \
     EuiccGoogle \
     ImsRcsService \
