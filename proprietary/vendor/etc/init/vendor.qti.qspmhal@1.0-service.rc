@@ -5,7 +5,7 @@
 #  All Rights Reserved.
 #  Confidential and Proprietary - Qualcomm Technologies, Inc.
 #===============================================================================
-service qspmhal /vendor/bin/vendor.qti.qspmhal@1.0-service
+service qspmhal_hidl /vendor/bin/vendor.qti.qspmhal@1.0-service
     class hal
     user system
     group system
